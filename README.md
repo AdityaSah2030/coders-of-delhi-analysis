@@ -5,7 +5,7 @@ An exploratory data analysis and JSON processing project focused on the Coders o
 ## Live Demo
 
 🚀 **Project Status**
-This is a standalone, pure Python EDA practice project. It has been restructured from Jupyter Notebooks to a production-ready Python package.
+This is a standalone, pure Python EDA practice project.
 
 ---
 
